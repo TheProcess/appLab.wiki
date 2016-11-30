@@ -1,7 +1,1 @@
-
-    _
-   ( \nnnn /  /
-    (`    \  /
-     `-.   \/
-        `,  )
-          ``  This is the foot(er).
+This is the footer.
